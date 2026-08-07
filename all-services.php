@@ -3,6 +3,20 @@ ob_start();
 include("include/data.php");
 ?>
 
+<section class="page-header">
+    <div class="page-header-bg" style="background-image: url(assets/images/backgrounds/breadcrumb.png)">
+    </div>
+    <div class="container">
+        <div class="page-header__inner">
+            <h2>All Services</h2>
+            <ul class="thm-breadcrumb list-unstyled">
+                <li><a href="index.php">Home</a></li>
+                <li><span>/</span></li>
+                <li>All Services</li>
+            </ul>
+        </div>
+    </div>
+</section>
 
 <!--Services Start-->
 <section class="services-three">

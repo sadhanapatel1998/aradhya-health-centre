@@ -1,125 +1,178 @@
         <!--Site Footer Start-->
-        <footer class="site-footer-two site-footer-two--home-five">
-            <div class="site-footer-two__shape-one float-bob-y">
-                <img src="assets/images/shapes/footer-2-shape-1-home-five.png" alt="delogis">
+        <footer class="site-footer">
+            <div class="site-footer__shape-1 float-bob-y">
+                <img src="assets/images/shapes/site-footer-shape-1.png" alt="">
             </div>
-            <div class="site-footer-two__shape-two float-bob-y">
-                <img src="assets/images/shapes/footer-2-shape-2-home-five.png" alt="delogis">
-            </div>
-            <div class="container">
-                <div class="site-footer-two__top">
-                    <div class="site-footer-two__logo">
-                        <a href="index.html"><img src="assets/images/resources/logo-6.png" width="140" alt="delogis"></a>
-                    </div>
-                    <div class="site-footer-two__social">
-                        <a href="https://facebook.com">
-                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                            <span class="sr-only">Facebook</span>
-                        </a>
-                        <a href="https://twitter.com">
-                            <i class="fab fa-twitter" aria-hidden="true"></i>
-                            <span class="sr-only">Twitter</span>
-                        </a>
-                        <a href="https://pinterest.com">
-                            <i class="fab fa-pinterest-p" aria-hidden="true"></i>
-                            <span class="sr-only">Pinterest</span>
-                        </a>
-                        <a href="https://instagram.com">
-                            <i class="fab fa-instagram" aria-hidden="true"></i>
-                            <span class="sr-only">Instagram</span>
+            <div class="site-footer__top">
+                <div class="container">
+                    <div class="site-footer__top-inner">
+                        <div class="site-footer__top-left">
+                            <div class="site-footer__top-icon">
+                                <span class="icon-business-people"></span>
+                            </div>
+                            <div class="site-footer__top-content">
+                                <h3>Consultation Hours: <span>Monday to Saturday | 12:30 PM - 6:00 PM</span></h3>
+                            </div>
+                        </div>
+                        <!-- <div class="site-footer__top-right">
+                            <div class="site-footer__social-shape-1 float-bob-y">
+                                <img src="assets/images/shapes/site-footer-social-shape.png" alt="" class="zoom-fade">
+                            </div>
+                            <div class="site-footer__social-title">
+                                <p>Follow on:</p>
+                            </div>
+                            <div class="site-footer__social">
+                                <a href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
+                                <a href="javascript:void(0);"><i class="fab fa-facebook"></i></a>
+                                <a href="javascript:void(0);"><i class="fab fa-pinterest-p"></i></a>
+                                <a href="javascript:void(0);"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div> -->
+
+                        <a href="contact-us.php" class="thm-btn thm-btn--two mt-md-0 mt-3" style="border: 1px solid #fff;">
+                            Book an Appointment
                         </a>
                     </div>
                 </div>
             </div>
             <div class="container">
-                <div class="row">
-                    <div class="col-xl-3 col-md-6 wow fadeInUp" data-wow-delay="100ms">
-                        <div class="footer-widget__column footer-widget__link">
-                            <div class="footer-widget__title-box">
-                                <h3 class="footer-widget__title">Explore</h3>
-                            </div>
-                            <ul class="footer-widget__link-list list-unstyled">
-                                <li><a href="about.html">About</a></li>
-                                <li><a href="make-appointment.html">Make Appointment</a></li>
-                                <li><a href="blog.html">Latest Post</a></li>
-                                <li><a href="team.html">Our Team</a></li>
-                                <li><a href="faq.html">Faqs</a></li>
-                                <li><a href="contact.html">Contact</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-md-6 wow fadeInUp" data-wow-delay="200ms">
-                        <div class="footer-widget__column footer-widget__Contact">
-                            <div class="footer-widget__title-box">
-                                <h3 class="footer-widget__title">Contact</h3>
-                            </div>
-                            <ul class="footer-widget__Contact-list list-unstyled">
-                                <li>
-                                    <div class="icon">
-                                        <span class="delogis-icons-two-telephone-call"></span>
-                                    </div>
-                                    <div class="text">
-                                        <p>
-                                            <a href="tel:9238008060">+92 3800 8060</a>
-                                            <a href="tel:2195550114">+21 9555-0114</a>
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="icon">
-                                        <span class="fas fa-globe"></span>
-                                    </div>
-                                    <div class="text">
-                                        <p>
-                                            <a href="mailto:mitc@example.com">mitc@example.com</a>
-                                            <a href="www.website.com">www.website.com</a>
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="icon">
-                                        <span class="delogis-icons-two-ping"></span>
-                                    </div>
-                                    <div class="text">
-                                        <p>
-                                            6391 Elgin St. Delaware<br> New York. USA
-                                        </p>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-xl-6 col-md-12 wow fadeInUp" data-wow-delay="300ms">
-                        <div class="footer-widget__column footer-widget__newsletter">
-                            <div class="footer-widget__title-box">
-                                <h3 class="footer-widget__title">Subscribe to get latest updates daily.</h3>
-                            </div>
-                            <form class="footer-widget__email-box" data-url="MC_FORM_URL">
-                                <div class="footer-widget__email-input-box">
-                                    <input type="email" placeholder="Email Address" name="email">
+                <div class="site-footer__middle">
+                    <div class="row">
+
+                        <!-- About -->
+                        <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="100ms">
+                            <div class="footer-widget__column footer-widget__about">
+                                <div class="footer-widget__logo">
+                                    <a href="index.php">
+                                        <img src="assets/images/logo/logo.png" alt="Aradhya Health Centre" class="w-50 bg-white p-2 rounded-3">
+                                    </a>
                                 </div>
-                                <button type="submit" class="footer-widget__subscribe-btn thm-btn thm-btn--two"><i class="delogis-icons-two-right-arrow"></i></button>
-                            </form>
-                            <div class="mc-form__response"></div>
-                            <div class="site-footer-two__checked-box">
-                                <input type="checkbox" name="agree" id="agree" checked="">
-                                <label for="agree"><span></span>I agree to all your terms and policies</label>
-                            </div>
-                            <div class="site-footer-two__gallery">
-                                <img src="assets/images/resources/gallery-1.jpg" alt="delogis">
-                                <img src="assets/images/resources/gallery-2.jpg" alt="delogis">
-                                <img src="assets/images/resources/gallery-3.jpg" alt="delogis">
-                                <img src="assets/images/resources/gallery-4.jpg" alt="delogis">
+
+                                <p class="footer-widget__about-text">
+                                    Aradhya Health Centre is committed to providing compassionate,
+                                    quality healthcare with experienced specialists, modern
+                                    diagnostics, and patient-centered medical services.
+                                </p>
                             </div>
                         </div>
+
+                        <!-- Quick Links -->
+                        <div class="col-xl-2 col-lg-2 col-md-6 wow fadeInUp" data-wow-delay="200ms">
+                            <div class="footer-widget__column footer-widget__link">
+
+                                <div class="footer-widget__title-box">
+                                    <h3 class="footer-widget__title">Quick Links</h3>
+                                </div>
+
+                                <ul class="footer-widget__link-list list-unstyled">
+                                    <li><a href="index.php">Home</a></li>
+                                    <li><a href="about-us.php">About Us</a></li>
+                                    <li><a href="facilities.php">Facilities</a></li>
+                                    <li><a href="all-services.php">All Services</a></li>
+                                    <li><a href="gallery.php">Gallery</a></li>
+                                    <li><a href="blog.php">Health Blogs</a></li>
+                                    <li><a href="contact-us.php">Contact Us</a></li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                        <!-- Services -->
+                        <div class="col-xl-2 col-lg-2 col-md-6 wow fadeInUp" data-wow-delay="300ms">
+                            <div class="footer-widget__column footer-widget__link">
+
+                                <div class="footer-widget__title-box">
+                                    <h3 class="footer-widget__title">Our Services</h3>
+                                </div>
+
+                                <ul class="footer-widget__link-list list-unstyled">
+                                    <li><a href="general-medicine.php">General Medicine</a></li>
+                                    <li><a href="diabetes-care.php">Diabetes Care</a></li>
+                                    <li><a href="diagnostic-services.php">Advanced Diagnostic</a></li>
+                                    <li><a href="hypertension-treatment.php">Hypertension Care</a></li>
+                                    <li><a href="womens-health.php">Women's Health</a></li>
+                                    <li><a href="high-risk-pregnancy.php">High-Risk Pregnancy</a></li>
+                                    <li><a href="pregnancy-care.php">Pregnancy Care</a></li>
+                                    <li><a href="infertility-iui.php">Infertility & IUI</a></li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                        <!-- Contact -->
+                        <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="400ms">
+                            <div class="footer-widget__column footer-widget__Contact">
+
+                                <div class="footer-widget__title-box">
+                                    <h3 class="footer-widget__title">Contact Information</h3>
+                                </div>
+
+                                <ul class="footer-widget__Contact-list list-unstyled">
+
+                                    <li>
+                                        <div class="icon">
+                                            <span class="fas fa-map-marker-alt"></span>
+                                        </div>
+                                        <div class="text">
+                                            <span>Visit Us</span>
+                                            <p>
+                                                <a href="https://maps.app.goo.gl/2HDUCawj8vxfjBvJ7" target="_blank" rel="noopener noreferrer">
+                                                    28/1 daishara maidan near hotel Surana palace in front of mukhiya nursing home ujjain 456010
+                                                </a>
+                                            </p>
+                                        </div>
+                                    </li>
+
+                                    <!-- <li>
+                                        <div class="icon">
+                                            <span class="fas fa-envelope"></span>
+                                        </div>
+                                        <div class="text">
+                                            <span>Email Us</span>
+                                            <p>
+                                                <a href="mailto:info@aradhyahealthcentre.com">
+                                                    info@aradhyahealthcentre.com
+                                                </a>
+                                            </p>
+                                        </div>
+                                    </li> -->
+
+                                    <li>
+                                        <div class="icon">
+                                            <span class="fas fa-phone-alt"></span>
+                                        </div>
+                                        <div class="text">
+                                            <span>Call Us</span>
+                                            <p>
+                                                <a href="tel:+917342530766">+91 73425 30766</a><br>
+                                                <a href="tel:+919109530766">+91 91095 30766</a>
+                                            </p>
+                                        </div>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </div>
-            <div class="site-footer-two__bottom">
+
+            <div class="site-footer__bottom">
                 <div class="container">
                     <div class="row">
                         <div class="col-xl-12">
-                            <p class="site-footer-two__bottom__text">© Copyright 2023 by <a href="index.html">Company.com</a></p>
+                            <div class="site-footer__bottom-inner">
+                                <p class="site-footer__bottom-text">
+                                    © <?php echo date('Y'); ?> Aradhya Health Centre. All Rights Reserved.
+                                    <span class="mx-2">|</span>
+                                    Website Managed By
+                                    <a href="https://www.hoverbusinessservices.com/" target="_blank" rel="noopener noreferrer">
+                                        Hover Business Services LLP
+                                    </a>
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>

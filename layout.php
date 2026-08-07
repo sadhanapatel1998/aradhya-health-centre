@@ -1,10 +1,18 @@
+<?php include('seo.php'); ?>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aradhya health centre </title>
+
+    <title><?= $pageMeta['title']; ?></title>
+    <meta name="description" content="<?= $pageMeta['description']; ?>">
+    <meta name="keywords" content="<?= $pageMeta['keywords']; ?>">
+    <meta name="robots" content="<?= $pageMeta['robots']; ?>">
+    <link rel="canonical" href="<?= $pageMeta['canonical']; ?>">
+
+
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
@@ -13,7 +21,6 @@
     <link rel="icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/favicons/site.webmanifest">
 
-    <meta name="description" content="Aradhya health centre">
 
     <!-- fonts -->
     <!-- Google Fonts: Urbanist -->
@@ -52,10 +59,7 @@
     <link rel="stylesheet" href="assets/css/delogis-color-2.css">
 </head>
 
-<body class="custom-cursor">
-
-    <div class="custom-cursor__cursor"></div>
-    <div class="custom-cursor__cursor-two"></div>
+<body>
 
     <div class="preloader">
         <div class="preloader__image"></div>
@@ -66,60 +70,50 @@
         <?php require_once("include/header.php"); ?>
         <?= $content ?? ''; ?>
         <?php require_once('include/footer.php') ?>
-    </div><!-- /.page-wrapper -->
-
+    </div>
 
     <div class="mobile-nav__wrapper">
         <div class="mobile-nav__overlay mobile-nav__toggler"></div>
-        <!-- /.mobile-nav__overlay -->
         <div class="mobile-nav__content">
             <span class="mobile-nav__close mobile-nav__toggler"><i class="fa fa-times"></i></span>
 
             <div class="logo-box">
-                <a href="index.html" aria-label="logo image"><img src="assets/images/resources/logo-2.png" width="135"
-                        alt=""></a>
+                <a href="index.php" aria-label="logo image">
+                    <img src="assets/images/logo/logo.png" width="135" class="bg-white p-1 rounded-2"
+                        alt="Logo"></a>
             </div>
-            <!-- /.logo-box -->
             <div class="mobile-nav__container"></div>
-            <!-- /.mobile-nav__container -->
             <ul class="mobile-nav__contact list-unstyled">
-                <li>
+                <!-- <li>
                     <i class="fa fa-envelope"></i>
-                    <a href="mailto:needhelp@packageName__.com">needhelp@delogis.com</a>
+                    <a href="mailto:info@aradhyahealthcentre.com">
+                        info@aradhyahealthcentre.com
+                    </a>
+                </li> -->
+                <li>
+                    <i class="fa fa-phone-alt"></i>
+                    <a href="tel:+917342530766">
+                        +91 73425 30766
+                    </a>
                 </li>
                 <li>
                     <i class="fa fa-phone-alt"></i>
-                    <a href="tel:666-888-0000">666 888 0000</a>
+                    <a href="tel:+919109530766">
+                        +91 91095 30766
+                    </a>
                 </li>
-            </ul><!-- /.mobile-nav__contact -->
-            <div class="mobile-nav__top">
+            </ul>
+            <!-- <div class="mobile-nav__top">
                 <div class="mobile-nav__social">
                     <a href="#" class="fab fa-twitter"></a>
                     <a href="#" class="fab fa-facebook-square"></a>
                     <a href="#" class="fab fa-pinterest-p"></a>
                     <a href="#" class="fab fa-instagram"></a>
-                </div><!-- /.mobile-nav__social -->
-            </div><!-- /.mobile-nav__top -->
+                </div>
+            </div> -->
         </div>
-        <!-- /.mobile-nav__content -->
     </div>
-    <!-- /.mobile-nav__wrapper -->
 
-    <div class="search-popup">
-        <div class="search-popup__overlay search-toggler"></div>
-        <!-- /.search-popup__overlay -->
-        <div class="search-popup__content">
-            <form action="#">
-                <label for="search" class="sr-only">search here</label><!-- /.sr-only -->
-                <input type="text" id="search" placeholder="Search Here...">
-                <button type="submit" aria-label="search submit" class="thm-btn thm-btn--two">
-                    <i class="icon-magnifying-glass"></i>
-                </button>
-            </form>
-        </div>
-        <!-- /.search-popup__content -->
-    </div>
-    <!-- /.search-popup -->
 
     <a href="#" data-target="html" class="scroll-to-target scroll-to-top"><i class="icon-up-arrow"></i></a>
 
@@ -151,6 +145,48 @@
 
     <!-- template js -->
     <script src="assets/js/delogis.js"></script>
+    <script>
+        function sendAppointment() {
+
+            var name = document.getElementById('name').value;
+            var phone = document.getElementById('phone').value;
+            var email = document.getElementById('email').value;
+            var date = document.getElementById('date').value;
+            var subject = document.getElementById('subject').value;
+            var message =
+                `*New Appointment Request*
+
+            Name : ${name}
+            Phone : ${phone}
+            Email : ${email}
+            Preferred Date : ${date}
+            Subject : ${subject}`;
+            var url = "https://wa.me/917342530766?text=" + encodeURIComponent(message);
+            window.open(url, "_blank");
+
+        }
+
+        function sendContact() {
+
+            var name = document.getElementById("cname").value;
+            var email = document.getElementById("cemail").value;
+            var phone = document.getElementById("cphone").value;
+            var subject = document.getElementById("csubject").value;
+            var message = document.getElementById("cmessage").value;
+            var text =
+                `*New Contact Enquiry*
+
+            Name : ${name}
+            Phone : ${phone}
+            Email : ${email}
+            Subject : ${subject}
+
+            Message :
+            ${message}`;
+            var url = "https://wa.me/917342530766?text=" + encodeURIComponent(text);
+            window.open(url, "_blank");
+        }
+    </script>
 </body>
 
 </html>

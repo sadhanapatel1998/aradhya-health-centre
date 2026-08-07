@@ -3,10 +3,6 @@ ob_start();
 include("include/data.php");
 ?>
 
-<!-- Main Sllider Five Start -->
-
-
-
 <!-- Main Sllider Start -->
 <section class="main-slider">
     <div class="main-slider__carousel owl-carousel owl-theme thm-owl__carousel" data-owl-options='{"loop": true, "items": 1, "navText": ["<span class=\"icon-left-arrow\"></span>","<span class=\"icon-right-arrow\"></span>"], "margin": 0, "dots": true, "nav": true, "animateOut": "slideOutDown", "animateIn": "fadeIn", "active": true, "smartSpeed": 1000, "autoplay": true, "autoplayTimeout": 7000, "autoplayHoverPause": false}'>
@@ -35,7 +31,7 @@ include("include/data.php");
                     <i class="delogis-icons-two-expertise"></i>
                 </div>
                 <h3 class="feature-six__single__title">
-                    Expert <br>Medical Care
+                    Expert Medical Care
                 </h3>
                 <p class="feature-six__single__text">
                     Comprehensive diagnosis and treatment by experienced specialists for diabetes, hypertension, infectious diseases, and general health concerns.
@@ -52,7 +48,7 @@ include("include/data.php");
                     <span class="icon-woman"></span>
                 </div>
                 <h3 class="feature-six__single__title">
-                    Women's Health <br>& Pregnancy Care
+                    Women's Health & Pregnancy Care
                 </h3>
                 <p class="feature-six__single__text">
                     Specialized gynecology, infertility treatment, high-risk pregnancy management, and Level-1 ART approved IUI services.
@@ -68,7 +64,7 @@ include("include/data.php");
                     <i class="bi bi-hospital-fill"></i>
                 </div>
                 <h3 class="feature-six__single__title">
-                    Advanced <br>Diagnostic Facilities
+                    Advanced Diagnostic Facilities
                 </h3>
                 <p class="feature-six__single__text">
                     In-house laboratory, sonography, ECG, 2D Echo, CTG, pharmacy, and ethical branded medicines for complete patient care.
@@ -92,7 +88,7 @@ include("include/data.php");
         <div class="row">
 
             <!-- Image -->
-            <div class="col-lg-6">
+            <div class="col-lg-6 order-md-1 order-2">
                 <div class="about-six__image wow fadeInUp" data-wow-delay="00ms">
                     <img src="assets/images/resources/about.jpg" alt="Aradhya Health Centre">
 
@@ -115,7 +111,7 @@ include("include/data.php");
             </div>
 
             <!-- Content -->
-            <div class="col-lg-6">
+            <div class="col-lg-6 order-md-2 order-1">
                 <div class="about-six__content">
 
                     <div class="section-title section-title--home-five text-left">
@@ -277,7 +273,8 @@ include("include/data.php");
 
 <!--Counter One Start-->
 <section class="counter-one">
-    <div class="counter-one__bg jarallax" data-jarallax="" data-speed="0.2" data-imgposition="50% 0%" style="background-image: url(assets/images/backgrounds/counter-one-bg.jpg);">
+    <div class="counter-one__bg jarallax" data-jarallax="" data-speed="0.2" data-imgposition="50% 0%"
+        style="background-image: url(assets/images/resources/feature-2-1.jpg);">
     </div>
     <div class="container">
         <div class="row">
@@ -343,7 +340,7 @@ include("include/data.php");
             </div>
 
             <div class="counter-one__btn-box">
-                <a href="appointment.php" class="counter-one__btn thm-btn">
+                <a href="contact-us.php" class="counter-one__btn thm-btn">
                     Book an Appointment
                 </a>
             </div>
@@ -460,7 +457,7 @@ include("include/data.php");
                                     <span class="delogis-icons-two-expertise"></span>
                                 </div>
                                 <h3 class="why-choose-five__box__title">
-                                    Experienced<br>
+                                    Experienced
                                     Specialists
                                 </h3>
                             </li>
@@ -470,7 +467,7 @@ include("include/data.php");
                                 </div>
 
                                 <h3 class="why-choose-five__box__title">
-                                    Modern<br>
+                                    Modern
                                     Diagnostics
                                 </h3>
                             </li>
@@ -483,7 +480,7 @@ include("include/data.php");
                             attention, timely diagnosis, effective treatment, and a comfortable
                             healthcare experience for every patient.
                         </p>
-                        <a href="about.php" class="thm-btn thm-btn--two">
+                        <a href="about-us.php" class="thm-btn thm-btn--two">
                             Discover More
                         </a>
                     </div>
@@ -499,10 +496,10 @@ include("include/data.php");
     <div class="container">
         <div class="row">
             <div class="col-xl-4 col-lg-4 col-md-6">
-                    <div class="section-title section-title--home-five text-left">
+                <div class="section-title section-title--home-five text-left">
                     <span class="section-title__tagline">
                         <span class="section-title__tagline__icon">
-                           <i class="bi bi-person-badge-fill"></i> 
+                            <i class="bi bi-person-badge-fill"></i>
                         </span>
                         Our Team
                     </span>
@@ -516,7 +513,7 @@ include("include/data.php");
                     personalized, and quality healthcare for every patient.
                 </p>
 
-                <a href="contact-us.php" class="thm-btn thm-btn--two mt-4">
+                <a href="contact-us.php" class="thm-btn thm-btn--two mt-4 mb-md-0 mb-4">
                     Get In Touch
                 </a>
             </div>
@@ -534,7 +531,7 @@ include("include/data.php");
 
                         <div class="team-one__name-box">
                             <h3>
-                                <a href="dr-manoj-kumar-maheshwari.php">
+                                <a href="javascript:void(0);">
                                     Dr. Manoj Kumar Maheshwari
                                 </a>
                             </h3>
@@ -561,8 +558,8 @@ include("include/data.php");
                         <div class="team-one__shape-1"></div>
                         <div class="team-one__name-box">
                             <h3>
-                                <a href="dr-rupali-maheshwari.php">
-                                   Dr. Rupali Maheshwari
+                                <a href="javascript:void(0);">
+                                    Dr. Rupali Maheshwari
                                 </a>
                             </h3>
                         </div>
@@ -576,27 +573,6 @@ include("include/data.php");
                 </div>
             </div>
         </div>
-        <!--CTA Start-->
-        <!-- <div class="cta-two">
-            <div class="cta-two__inner">
-                <div class="cta-two__img">
-                    <img src="assets/images/resources/cta-two-img.jpg" alt="">
-                    <div class="cta-two__icon">
-                        <span class="icon-psychologist-1"></span>
-                    </div>
-                </div>
-                <div class="cta-two__text">
-                    <p>Looking for a Psychology
-                        <br> Counseling Services?
-                    </p>
-                </div>
-                <div class="cta-two__btn-box">
-                    <a href="make-appointment.html" class="cta-two__btn thm-btn">Make Appointment</a>
-                </div>
-            </div>
-        </div> -->
-        <!--CTA End-->
-
     </div>
 </section>
 <!--Team Page End-->
@@ -623,30 +599,33 @@ include("include/data.php");
                             <span class="icon-phone"></span>
                         </div>
                         <p class="contact-one__sub-title">Call now</p>
-                        <h3 class="contact-one__title">10 Minutes
-                            Free for First
-                            Session</h3>
-                        <p class="contact-one__nummber"><a href="tel:+926668880000">+92 (666) 888 0000</a></p>
+                        <h3 class="contact-one__title"><strong>
+                                Book Your
+                                Appointment
+                                Today
+                            </strong>
+                        </h3>
+                        <p class="contact-one__nummber"><a href="tel:+919109530766">+91 91095 30766</a></p>
                     </div>
                 </div>
             </div>
             <div class="col-xl-6 col-lg-8">
                 <div class="contact-one__right">
 
-                  <div class="section-title section-title--home-five text-left">
-                    <span class="section-title__tagline">
-                        <span class="section-title__tagline__icon">
-                           <i class="bi bi-person-badge-fill"></i> 
+                    <div class="section-title section-title--home-five text-left">
+                        <span class="section-title__tagline">
+                            <span class="section-title__tagline__icon">
+                                <i class="bi bi-person-badge-fill"></i>
+                            </span>
+                            Contact with Us
                         </span>
-                        contact with us
-                    </span>
-                    <h2 class="section-title__title">
-                        Fill the Form, <span>Book</span>
+                        <h2 class="section-title__title">
+                            Fill the Form, <span>Book</span>
                             Online Consultations
-                    </h2>
-                </div>
+                        </h2>
+                    </div>
                     <div class="contact-one__form-box">
-                        <form action="assets/inc/sendemail.php" class="contact-one__form contact-form-validated" novalidate="novalidate">
+                        <!-- <form id="appointmentForm" class="contact-one__form">
                             <div class="row">
                                 <div class="col-xl-6 col-lg-6">
                                     <div class="contact-one__form-input-box">
@@ -658,32 +637,24 @@ include("include/data.php");
                                         <input type="text" placeholder="Phone" name="phone">
                                     </div>
                                 </div>
-                                <div class="col-xl-12 col-lg-12">
-                                    <div class="contact-one__form-input-box">
-                                        <select class="selectpicker" aria-label="Default select example">
-                                            <option selected="">Select a Program</option>
-                                            <option value="1">Select a Program 01</option>
-                                            <option value="2">Select a Program 02</option>
-                                            <option value="3">Select a Program 02</option>
-                                        </select>
-                                    </div>
-                                </div>
+
                                 <div class="col-xl-6 col-lg-6">
                                     <div class="contact-one__form-input-box">
-                                        <select class="selectpicker" aria-label="Default select example">
-                                            <option selected="">Booking for?</option>
-                                            <option value="1">Booking for 01</option>
-                                            <option value="2">Booking for 02</option>
-                                            <option value="3">Booking for 03</option>
-                                        </select>
+                                        <input type="email" placeholder="Email" name="phone">
                                     </div>
                                 </div>
+
                                 <div class="col-xl-6 col-lg-6">
                                     <div class="contact-one__form-input-box">
                                         <input type="text" placeholder="Select Date" name="date" id="datepicker">
                                         <div class="contact-one__form-icon">
                                             <i class="fas fa-calendar"></i>
                                         </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-12 col-lg-12">
+                                    <div class="contact-one__form-input-box">
+                                        <input type="text" placeholder="Subject" name="subject">
                                     </div>
                                 </div>
                             </div>
@@ -695,8 +666,53 @@ include("include/data.php");
                                     </div>
                                 </div>
                             </div>
+                        </form> -->
+
+
+                        <form id="appointmentForm" class="contact-one__form">
+                            <div class="row">
+
+                                <div class="col-xl-6">
+                                    <div class="contact-one__form-input-box">
+                                        <input type="text" placeholder="Full Name" id="name" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-xl-6">
+                                    <div class="contact-one__form-input-box">
+                                        <input type="text" placeholder="Phone" id="phone" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-xl-6">
+                                    <div class="contact-one__form-input-box">
+                                        <input type="email" placeholder="Email" id="email">
+                                    </div>
+                                </div>
+
+                                <div class="col-xl-6">
+                                    <div class="contact-one__form-input-box">
+                                        <input type="date" placeholder="Appointment Date" id="date">
+                                    </div>
+                                </div>
+
+                                <div class="col-xl-12">
+                                    <div class="contact-one__form-input-box">
+                                        <input type="text" placeholder="Subject" id="subject">
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="row">
+                                <div class="col-xl-12">
+                                    <div class="contact-one__form btn-box">
+                                        <button type="button" onclick="sendAppointment()" class="thm-btn contact-one__form-btn">Book Online
+                                            Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </form>
-                        <div class="result"></div>
+
                     </div>
                 </div>
             </div>
@@ -711,22 +727,30 @@ include("include/data.php");
         <div class="row">
             <div class="col-xl-4">
                 <div class="testimonial-two__left">
-                    <div class="section-title text-left">
-                        <span class="section-title__tagline">our testimonials</span>
-                        <h2 class="section-title__title">What <span>They’re</span>
-                            Talking?</h2>
+                    <div class="section-title section-title--home-five text-left">
+                        <span class="section-title__tagline">
+                            <span class="section-title__tagline__icon">
+                                <i class="bi bi-chat-quote-fill"></i>
+                            </span>
+                            Our Testimonials
+                        </span>
+                        <h2 class="section-title__title">
+                            What They’re Talking?
+                        </h2>
                     </div>
-                    <p class="testimonial-two__text">Lorem ipsum is simply free text dolor sit amet, consectetur
-                        notted adipisicing elit.</p>
+
+                    <p class="testimonial-two__text">
+                        Read what our patients say about their experience, trusted care, and quality treatment at Aradhya Health Centre.
+                    </p>
                     <div class="testimonial-two__ratting-box">
                         <p class="testimonial-two__ratting-title">4.9 Average Rating</p>
-                        <div class="testimonial-two__ratting">
+                        <!-- <div class="testimonial-two__ratting">
                             <i class="fa fa-star"></i>
                             <i class="fa fa-star"></i>
                             <i class="fa fa-star"></i>
                             <i class="fa fa-star"></i>
                             <i class="fa fa-star"></i>
-                        </div>
+                        </div> -->
                     </div>
                 </div>
             </div>
@@ -756,146 +780,37 @@ include("include/data.php");
                                     }
                                 }
                             }'>
-                        <!--Testimonial Two Single Start-->
-                        <div class="item">
-                            <div class="testimonial-two__single">
-                                <div class="testimonial-two__inner">
-                                    <div class="testimonial-two__shape-1">
-                                        <img src="assets/images/shapes/testimonial-two-shape-1.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__icon-quote">
-                                        <img src="assets/images/icon/testimonial-two-icon-quote.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__client-info">
-                                        <div class="testimonial-two__client-img">
-                                            <img src="assets/images/testimonial/testimonial-2-1.jpg" alt="">
+                        <?php foreach ($testimonials as $testimonial): ?>
+                            <div class="item">
+                                <div class="testimonial-two__single">
+                                    <div class="testimonial-two__inner">
+                                        <div class="testimonial-two__shape-1">
+                                            <img src="assets/images/shapes/testimonial-two-shape-1.png" alt="">
                                         </div>
-                                        <div class="testimonial-two__client-content">
-                                            <p>customer</p>
-                                            <h3>Alexa Ronobs</h3>
-                                            <div class="testimonial-two__client-ratting">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
+                                        <div class="testimonial-two__icon-quote">
+                                            <img src="assets/images/icon/testimonial-two-icon-quote.png" alt="">
+                                        </div>
+                                        <div class="testimonial-two__client-info">
+                                            <div class="testimonial-two__client-img">
+                                                <img src="<?= $testimonial['image']; ?>" alt="<?= $testimonial['name']; ?>">
+                                            </div>
+                                            <div class="testimonial-two__client-content">
+                                                <p><?= $testimonial['designation']; ?></p>
+                                                <h3><?= $testimonial['name']; ?></h3>
+                                                <div class="testimonial-two__client-ratting">
+                                                    <?php for ($i = 0; $i < 5; $i++): ?>
+                                                        <i class="fa fa-star"></i>
+                                                    <?php endfor; ?>
+                                                </div>
                                             </div>
                                         </div>
+                                        <p class="testimonial-two__client-text">
+                                            <?= $testimonial['review']; ?>
+                                        </p>
                                     </div>
-                                    <p class="testimonial-two__client-text">This is due to their excellent
-                                        service,
-                                        competitive pricing and customer support. It’s throughly refresing to
-                                        get
-                                        such a personal touch.</p>
                                 </div>
                             </div>
-                        </div>
-                        <!--Testimonial Two Single End-->
-                        <!--Testimonial Two Single Start-->
-                        <div class="item">
-                            <div class="testimonial-two__single">
-                                <div class="testimonial-two__inner">
-                                    <div class="testimonial-two__shape-1">
-                                        <img src="assets/images/shapes/testimonial-two-shape-1.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__icon-quote">
-                                        <img src="assets/images/icon/testimonial-two-icon-quote.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__client-info">
-                                        <div class="testimonial-two__client-img">
-                                            <img src="assets/images/testimonial/testimonial-2-2.jpg" alt="">
-                                        </div>
-                                        <div class="testimonial-two__client-content">
-                                            <p>customer</p>
-                                            <h3>Christine Eve</h3>
-                                            <div class="testimonial-two__client-ratting">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <p class="testimonial-two__client-text">This is due to their excellent
-                                        service,
-                                        competitive pricing and customer support. It’s throughly refresing to
-                                        get
-                                        such a personal touch.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Testimonial Two Single End-->
-                        <!--Testimonial Two Single Start-->
-                        <div class="item">
-                            <div class="testimonial-two__single">
-                                <div class="testimonial-two__inner">
-                                    <div class="testimonial-two__shape-1">
-                                        <img src="assets/images/shapes/testimonial-two-shape-1.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__icon-quote">
-                                        <img src="assets/images/icon/testimonial-two-icon-quote.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__client-info">
-                                        <div class="testimonial-two__client-img">
-                                            <img src="assets/images/testimonial/testimonial-2-3.jpg" alt="">
-                                        </div>
-                                        <div class="testimonial-two__client-content">
-                                            <p>customer</p>
-                                            <h3>Alesha Martin</h3>
-                                            <div class="testimonial-two__client-ratting">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <p class="testimonial-two__client-text">This is due to their excellent
-                                        service,
-                                        competitive pricing and customer support. It’s throughly refresing to
-                                        get
-                                        such a personal touch.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Testimonial Two Single End-->
-                        <!--Testimonial Two Single Start-->
-                        <div class="item">
-                            <div class="testimonial-two__single">
-                                <div class="testimonial-two__inner">
-                                    <div class="testimonial-two__shape-1">
-                                        <img src="assets/images/shapes/testimonial-two-shape-1.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__icon-quote">
-                                        <img src="assets/images/icon/testimonial-two-icon-quote.png" alt="">
-                                    </div>
-                                    <div class="testimonial-two__client-info">
-                                        <div class="testimonial-two__client-img">
-                                            <img src="assets/images/testimonial/testimonial-2-4.jpg" alt="">
-                                        </div>
-                                        <div class="testimonial-two__client-content">
-                                            <p>customer</p>
-                                            <h3>Pamela Kapor</h3>
-                                            <div class="testimonial-two__client-ratting">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <p class="testimonial-two__client-text">This is due to their excellent
-                                        service,
-                                        competitive pricing and customer support. It’s throughly refresing to
-                                        get
-                                        such a personal touch.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Testimonial Two Single End-->
+                        <?php endforeach; ?>
                     </div>
                 </div>
             </div>
@@ -911,10 +826,17 @@ include("include/data.php");
         <div class="row">
             <div class="col-xl-6">
                 <div class="faq-one__left">
-                    <div class="section-title text-left">
-                        <span class="section-title__tagline">question & answers</span>
-                        <h2 class="section-title__title">Issues of <span>Psychological</span>
-                            Therapy by Expert</h2>
+                    <div class="section-title section-title--home-five text-left">
+                        <span class="section-title__tagline">
+                            <span class="section-title__tagline__icon">
+                                <i class="bi bi-question-circle-fill"></i>
+                            </span>
+                            Frequently Asked Questions
+                        </span>
+                        <h2 class="section-title__title">
+                            Your <span>Healthcare</span>
+                            Questions Answered
+                        </h2>
                     </div>
                     <div class="faq-one__img-and-points">
                         <div class="faq-one__img">
@@ -926,8 +848,8 @@ include("include/data.php");
                                     <span class="icon-right-arrow"></span>
                                 </div>
                                 <div class="content">
-                                    <h3>Donec Quis felis</h3>
-                                    <p>Lorem ipsum is simply free text amet, pass of consect notted.</p>
+                                    <h3>Experienced Specialists</h3>
+                                    <p>Expert care in General Medicine, Diabetes, Women's Health and Pregnancy Care.</p>
                                 </div>
                             </li>
                             <li>
@@ -935,8 +857,8 @@ include("include/data.php");
                                     <span class="icon-right-arrow"></span>
                                 </div>
                                 <div class="content">
-                                    <h3>Better Help Therapy</h3>
-                                    <p>Lorem ipsum is simply free text amet, pass of consect notted.</p>
+                                    <h3>Modern Diagnostic Facilities</h3>
+                                    <p>Laboratory, Sonography, ECG, 2D Echo, CTG and Pharmacy under one roof.</p>
                                 </div>
                             </li>
                         </ul>
@@ -946,50 +868,18 @@ include("include/data.php");
             <div class="col-xl-6">
                 <div class="faq-one__right">
                     <div class="accrodion-grp" data-grp-name="faq-one-accrodion">
-                        <div class="accrodion">
-                            <div class="accrodion-title">
-                                <h4>Is Better Help Therapy Right for You?</h4>
+                        <?php foreach ($faqs as $index => $faq): ?>
+                            <div class="accrodion <?= $index == 0 ? 'active' : ''; ?>">
+                                <div class="accrodion-title">
+                                    <h4><?= $faq['question']; ?></h4>
+                                </div>
+                                <div class="accrodion-content">
+                                    <div class="inner">
+                                        <p><?= $faq['answer']; ?></p>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="accrodion-content">
-                                <div class="inner">
-                                    <p>There are many variations of passages of available but the have suffered
-                                        alteration in that some form by injected.</p>
-                                </div><!-- /.inner -->
-                            </div>
-                        </div>
-                        <div class="accrodion  active">
-                            <div class="accrodion-title">
-                                <h4>What are the Different Types of Psychotherapy?</h4>
-                            </div>
-                            <div class="accrodion-content">
-                                <div class="inner">
-                                    <p>There are many variations of passages of available but the have suffered
-                                        alteration in that some form by injected.</p>
-                                </div><!-- /.inner -->
-                            </div>
-                        </div>
-                        <div class="accrodion">
-                            <div class="accrodion-title">
-                                <h4>What is a Psychological Evaluation?</h4>
-                            </div>
-                            <div class="accrodion-content">
-                                <div class="inner">
-                                    <p>There are many variations of passages of available but the have suffered
-                                        alteration in that some form by injected.</p>
-                                </div><!-- /.inner -->
-                            </div>
-                        </div>
-                        <div class="accrodion">
-                            <div class="accrodion-title">
-                                <h4>You have Difficulty Sustaining your Attention?</h4>
-                            </div>
-                            <div class="accrodion-content">
-                                <div class="inner">
-                                    <p>There are many variations of passages of available but the have suffered
-                                        alteration in that some form by injected.</p>
-                                </div><!-- /.inner -->
-                            </div>
-                        </div>
+                        <?php endforeach; ?>
                     </div>
                 </div>
             </div>
@@ -1002,67 +892,44 @@ include("include/data.php");
 <section class="blog-four">
     <div class="container">
         <div class="section-title section-title--home-five text-center">
-            <span class="section-title__tagline"><span class="section-title__tagline__icon"><i class="delogis-icons-two-brain"></i></span>Article</span>
-            <h2 class="section-title__title">Latest News & Articles <br>From the Blog</h2>
+            <span class="section-title__tagline">
+                <span class="section-title__tagline__icon">
+                    <i class="bi bi-journal-medical"></i>
+                </span>
+                Health Articles
+            </span>
+
+            <h2 class="section-title__title">
+                Latest Health Tips & <br>
+                Medical Articles
+            </h2>
         </div>
         <div class="row gutter-y-30">
-            <!--Blog Start-->
-            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="00ms">
-                <div class="blog-four__single">
-                    <div class="blog-four__single__image">
-                        <img src="assets/images/blog/blog-4-1.jpg" alt="Aradhya Health Center">
-                        <a href="blog-details.html" class="blog-four__single__image__link"></a>
-                    </div>
-                    <div class="blog-four__single__content">
-                        <div class="blog-four__single__date"><span>09</span>Jan</div>
-                        <div class="blog-four__single__comment">
-                            <span class="fas fa-comments"></span><a href="blog-details.html">2 Comments</a>
+            <?php foreach ($blogs as $blog): ?>
+                <div class="col-lg-4 col-md-6 wow fadeInUp">
+                    <div class="blog-four__single">
+                        <div class="blog-four__single__image">
+                            <img src="<?= $blog['image']; ?>" alt="<?= $blog['title']; ?>">
+                            <a href="<?= $blog['slug']; ?>" class="blog-four__single__image__link"></a>
                         </div>
-                        <h3 class="blog-four__single__title"><a href="blog-details.html">5 Essential Tips for
-                                Managing Over whelming Situations</a></h3>
-                    </div>
-                    <a class="blog-four__single__rm" href="blog-details.html">Read More<span class="delogis-icons-two-right-arrow"></span></a>
-                </div>
-            </div>
-            <!--Blog End-->
-            <!--Blog Start-->
-            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="100ms">
-                <div class="blog-four__single">
-                    <div class="blog-four__single__image">
-                        <img src="assets/images/blog/blog-4-2.jpg" alt="Aradhya Health Center">
-                        <a href="blog-details.html" class="blog-four__single__image__link"></a>
-                    </div>
-                    <div class="blog-four__single__content">
-                        <div class="blog-four__single__date"><span>13</span>Apr</div>
-                        <div class="blog-four__single__comment">
-                            <span class="fas fa-comments"></span><a href="blog-details.html">2 Comments</a>
+                        <div class="blog-four__single__content">
+
+                            <div class="blog-four__single__date">
+                                <span><?= $blog['day']; ?></span><?= $blog['month']; ?>
+                            </div>
+                            <h3 class="blog-four__single__title">
+                                <a href="<?= $blog['slug']; ?>">
+                                    <?= $blog['title']; ?>
+                                </a>
+                            </h3>
                         </div>
-                        <h3 class="blog-four__single__title"><a href="blog-details.html">5 Things to Remember
-                                When You Can't Take it Anymore</a></h3>
+                        <a class="blog-four__single__rm" href="<?= $blog['slug']; ?>">
+                            Read More
+                            <span class="delogis-icons-two-right-arrow"></span>
+                        </a>
                     </div>
-                    <a class="blog-four__single__rm" href="blog-details.html">Read More<span class="delogis-icons-two-right-arrow"></span></a>
                 </div>
-            </div>
-            <!--Blog End-->
-            <!--Blog Start-->
-            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="200ms">
-                <div class="blog-four__single">
-                    <div class="blog-four__single__image">
-                        <img src="assets/images/blog/blog-4-3.jpg" alt="Aradhya Health Center">
-                        <a href="blog-details.html" class="blog-four__single__image__link"></a>
-                    </div>
-                    <div class="blog-four__single__content">
-                        <div class="blog-four__single__date"><span>10</span>Mar</div>
-                        <div class="blog-four__single__comment">
-                            <span class="fas fa-comments"></span><a href="blog-details.html">2 Comments</a>
-                        </div>
-                        <h3 class="blog-four__single__title"><a href="blog-details.html">See What is an ‘Energy
-                                and How to Protect Yourself</a></h3>
-                    </div>
-                    <a class="blog-four__single__rm" href="blog-details.html">Read More<span class="delogis-icons-two-right-arrow"></span></a>
-                </div>
-            </div>
-            <!--Blog End-->
+            <?php endforeach; ?>
         </div>
     </div>
 </section>

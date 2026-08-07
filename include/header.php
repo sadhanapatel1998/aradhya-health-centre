@@ -4,52 +4,36 @@
             <ul class="main-header-topbar-two__info">
                 <li>
                     <span class="main-header-topbar-two__info__icon"><i class="fas fa-map-marker-alt"></i></span>
-                    <a href="https://maps.app.goo.gl/PNxK56Hk5xRusoeB6" target="_blank">Freeganj, Madhav Nagar, near hotel surana palace, Madhya Pradesh 456010</a>
+                    <a href="https://maps.app.goo.gl/2HDUCawj8vxfjBvJ7" target="_blank">
+                        28/1 daishara maidan near hotel Surana palace in front of mukhiya nursing home ujjain 456010</a>
                 </li>
-                <li>
+                <!-- <li>
                     <span class="main-header-topbar-two__info__icon"><i class="fas fa-envelope"></i></span>
-                    <a href="mailto:needhelp@company.com">needhelp@company.com</a>
-                </li>
+                    <a href="mailto:info@aradhyahealthcentre.com">info@aradhyahealthcentre.com</a>
+                </li> -->
             </ul>
             <div class="main-header-topbar-two__right">
-                <!-- <div class="main-header-topbar-two__social">
-                    <a href="https://facebook.com">
-                        <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                        <span class="sr-only">Facebook</span>
-                    </a>
-                    <a href="https://twitter.com">
-                        <i class="fab fa-twitter" aria-hidden="true"></i>
-                        <span class="sr-only">Twitter</span>
-                    </a>
-                    <a href="https://pinterest.com">
-                        <i class="fab fa-pinterest-p" aria-hidden="true"></i>
-                        <span class="sr-only">Pinterest</span>
-                    </a>
-                    <a href="https://instagram.com">
-                        <i class="fab fa-instagram" aria-hidden="true"></i>
-                        <span class="sr-only">Instagram</span>
-                    </a>
-                </div> -->
+<!-- 
                 <div class="main-header-topbar-two__menu">
                     <div class="main-header-topbar-two__social">
-                        <a href="https://facebook.com">
+                        <a href="javascript:void(0);">
                             <i class="fab fa-facebook-f" aria-hidden="true"></i>
                             <span class="sr-only">Facebook</span>
                         </a>
-                        <a href="https://twitter.com">
+                        <a href="javascript:void(0);">
                             <i class="fab fa-twitter" aria-hidden="true"></i>
                             <span class="sr-only">Twitter</span>
                         </a>
-                        <a href="https://pinterest.com">
+                        <a href="javascript:void(0);">
                             <i class="fab fa-pinterest-p" aria-hidden="true"></i>
                             <span class="sr-only">Pinterest</span>
                         </a>
-                        <a href="https://instagram.com">
+                        <a href="javascript:void(0);">
                             <i class="fab fa-instagram" aria-hidden="true"></i>
                             <span class="sr-only">Instagram</span>
                         </a>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </div>
@@ -59,7 +43,7 @@
         <div class="container">
             <div class="main-menu__wrapper clearfix">
                 <div class="main-header-five__logo">
-                    <a href="index.html"><img src="assets/images/logo/logo.png" alt="Aradhya health centre" class="logo"></a>
+                    <a href="index.php"><img src="assets/images/logo/logo.png" alt="Aradhya health centre" class="logo"></a>
                 </div>
                 <div class="main-menu__main-menu-box">
                     <ul class="main-menu__list">
@@ -80,7 +64,7 @@
                         </li> -->
 
                         <li class="dropdown">
-                            <a href="services.php">Services</a>
+                            <a href="javascript:void(0);">Services</a>
                             <ul class="sub-menu">
                                 <li><a href="general-medicine.php">General Medicine</a></li>
                                 <li><a href="diabetes-care.php">Diabetes Care</a></li>
@@ -139,5 +123,5 @@
 </header>
 
 <div class="stricky-header stricked-menu main-menu main-header-five">
-    <div class="sticky-header__content"></div><!-- /.sticky-header__content -->
-</div><!-- /.stricky-header -->
+    <div class="sticky-header__content"></div>
+</div>
