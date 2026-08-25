@@ -23848,3 +23848,23 @@ body.megamenu-popup-active .mobile-nav__content {
   padding-top: 80px;
   background-color: #fff;
 }
+
+/* Desktop: Show desktop banner */
+.main-slider .desktop-banner {
+    display: block !important;
+}
+
+.main-slider .mobile-banner {
+    display: none !important;
+}
+
+/* Mobile: Show mobile banner */
+@media (max-width: 767.98px) {
+    .main-slider .desktop-banner {
+        display: none !important;
+    }
+
+    .main-slider .mobile-banner {
+        display: block !important;
+    }
+}

@@ -8,12 +8,14 @@ include("include/data.php");
     <div class="main-slider__carousel owl-carousel owl-theme thm-owl__carousel" data-owl-options='{"loop": true, "items": 1, "navText": ["<span class=\"icon-left-arrow\"></span>","<span class=\"icon-right-arrow\"></span>"], "margin": 0, "dots": true, "nav": true, "animateOut": "slideOutDown", "animateIn": "fadeIn", "active": true, "smartSpeed": 1000, "autoplay": true, "autoplayTimeout": 7000, "autoplayHoverPause": false}'>
         <div class="item main-slider__slide-1">
             <div class="main-slider__bg">
-                <img src="assets/images/banner/banner-1.jpg" alt="Aradhya Health Center" class="Banner">
+                <img src="assets/images/banner/banner-1.jpg" alt="Aradhya Health Center" class="Banner desktop-banner">
+                <img src="assets/images/banner/mobile-banner-1.jpg" alt="Aradhya Health Center" class="Banner mobile-banner">
             </div>
         </div>
         <div class="item main-slider__slide-2">
             <div class="main-slider__bg">
-                <img src="assets/images/banner/banner-2.jpg" alt="Aradhya Health Center" class="Banner">
+                <img src="assets/images/banner/banner-2.jpg" alt="Aradhya Health Center" class="Banner desktop-banner">
+                <img src="assets/images/banner/mobile-banner-2.jpg" alt="Aradhya Health Center" class="Banner mobile-banner">
             </div>
         </div>
     </div>
